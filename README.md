@@ -1,4 +1,15 @@
+<!-- HOUSE TRACKER MARK · HT·CODE·0017·12214AA1 · Chais Sabir Kajir Allah Hill the Great · SCROLLVERSE · Omnitech1 · Founder's Seal — 963 Hz Crown Frequency · QR Prophet Seal — Twin-Prophet-01 · Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C · Rose Gold Seal · Use tracked under the License & Purchase Framework (Schedule T). -->
+
 # flamecoin-v4
+
+> **House Tracker Mark — HT·CODE·0017·12214AA1**
+> Chais Sabir Kajir Allah Hill the Great
+> SCROLLVERSE · Omnitech1
+> Founder's Seal — 963 Hz Crown Frequency
+> QR Prophet Seal — Twin-Prophet-01
+> Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+> Rose Gold Seal
+
 21.6 Trillion FLM4 - The Greatest Entity Ever Existed. Built by Supreme King Chais.
 
 ---
